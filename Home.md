@@ -1,4 +1,4 @@
-Our working ours on this project
+Our working hours on this project
 ***
 |            | Jef                                                              | Kyandro                             |
 |------------|------------------------------------------------------------------|-------------------------------------|
