@@ -1,7 +1,10 @@
-Our working hours on this project
+Our working ours on this project
+
+https://www.tablesgenerator.com/markdown_tables
+
 ***
-|            | Jef                                                              | Kyandro                             |
-|------------|------------------------------------------------------------------|-------------------------------------|
-| 30/04/2023 | Switch tailwind to bootstrap completely.  Login en auth frontend | Research mongodb and postgresql db  |
-| 01/05/2023 | Start on notification page                                       | Set-up postgresql db                |
-|            |                                                                  |                                     |
+|            | Jef                                                              | # Hours | Kyandro                             | # Hours |
+|------------|------------------------------------------------------------------|---------|-------------------------------------|---------|
+| 30/04/2023 | Switch tailwind to bootstrap completely.  Login en auth frontend | 4       | Research mongodb and postgresql db  |         |
+| 01/05/2023 | Start on notification page                                       |         | Set-up postgresql db                |         |
+|            |                                                                  |         |                                     |         |
